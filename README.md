@@ -39,7 +39,7 @@ twindy/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/twindy
+git clone https://github.com/codebyhweb/Twindy
 ```
 
 ```
