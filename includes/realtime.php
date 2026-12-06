@@ -54,8 +54,8 @@ class Realtime {
             return true;
         }
 
-        // Game session channel (private-duoplay-match-{uuid} or game-{uuid})
-        if (preg_match('/^(?:game-|private-duoplay-match-)([a-f0-9\-]+)$/i', $channel, $matches)) {
+        // Game session channel (private-twindy-match-{uuid} or game-{uuid})
+        if (preg_match('/^(?:game-|private-twindy-match-)([a-f0-9\-]+)$/i', $channel, $matches)) {
             $uuid = $matches[1];
             $session = Database::fetch("SELECT player1_id, player2_id FROM game_sessions WHERE uuid = ?", [$uuid]);
             if ($session) {

@@ -1,7 +1,7 @@
 {
   "name": "DUO PLAY - Two Players. One World.",
   "short_name": "DUO PLAY",
-  "id": "com.duoplay.app",
+  "id": "com.twindy.app",
   "description": "Private multiplayer web gaming platform designed exclusively for two players.",
   "start_url": "/dashboard.php",
   "scope": "/",

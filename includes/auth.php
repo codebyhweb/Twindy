@@ -11,8 +11,8 @@ require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/database.php';
 
 class Auth {
-    const COOKIE_NAME = 'duoplay_session_token';
-    const PLAYER_COOKIE = 'duoplay_player_id';
+    const COOKIE_NAME = 'twindy_session_token';
+    const PLAYER_COOKIE = 'twindy_player_id';
 
     /**
      * Check if a player is currently logged in on this device
@@ -26,8 +26,8 @@ class Auth {
      */
     public static function getCurrentUserId(): ?int {
         // 1. Session check
-        if (!empty($_SESSION['duoplay_user_id']) && in_array((int)$_SESSION['duoplay_user_id'], [1, 2])) {
-            return (int)$_SESSION['duoplay_user_id'];
+        if (!empty($_SESSION['twindy_user_id']) && in_array((int)$_SESSION['twindy_user_id'], [1, 2])) {
+            return (int)$_SESSION['twindy_user_id'];
         }
 
         // 2. Persistent session token in cookie
@@ -40,7 +40,7 @@ class Auth {
             ", [$token]);
 
             if ($session && in_array((int)$session['user_id'], [1, 2])) {
-                $_SESSION['duoplay_user_id'] = (int)$session['user_id'];
+                $_SESSION['twindy_user_id'] = (int)$session['user_id'];
                 // Update last active
                 Database::query("UPDATE user_sessions SET last_active = datetime('now') WHERE session_token = ?", [$token]);
                 return (int)$session['user_id'];
@@ -50,7 +50,7 @@ class Auth {
         // 3. Fallback persistent player cookie
         if (!empty($_COOKIE[self::PLAYER_COOKIE]) && in_array((int)$_COOKIE[self::PLAYER_COOKIE], [1, 2])) {
             $uid = (int)$_COOKIE[self::PLAYER_COOKIE];
-            $_SESSION['duoplay_user_id'] = $uid;
+            $_SESSION['twindy_user_id'] = $uid;
             return $uid;
         }
 
@@ -79,8 +79,8 @@ class Auth {
         ", [$token, $userId, $ip, $ua]);
 
         // Set session and long-lived 30-day cookie
-        $_SESSION['duoplay_user_id'] = $userId;
-        $_SESSION['duoplay_session_token'] = $token;
+        $_SESSION['twindy_user_id'] = $userId;
+        $_SESSION['twindy_session_token'] = $token;
 
         setcookie(self::COOKIE_NAME, $token, [
             'expires' => time() + (86400 * 30),

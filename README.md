@@ -1,4 +1,4 @@
-# DuoPlay
+# Twindy
 
 > A private two-player game arcade. Two people, one world.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-DuoPlay is a deliberately small multiplayer arcade for exactly two people. There is no sign-up, no room
+Twindy is a deliberately small multiplayer arcade for exactly two people. There is no sign-up, no room
 codes and no lobby — the platform already knows both players. When one starts a match the other sees a
 live join prompt, and every result is recorded in a permanent head-to-head ledger.
 
@@ -29,7 +29,7 @@ live join prompt, and every result is recorded in a permanent head-to-head ledge
 ## Project Structure
 
 ```
-duoplay/
+twindy/
 ├── `games/` — individual game modules
 ├── `api/` — match and state endpoints
 ├── `assets/` — front-end scripts and styles
@@ -39,7 +39,7 @@ duoplay/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/duoplay
+git clone https://github.com/codebyhweb/twindy
 ```
 
 ```

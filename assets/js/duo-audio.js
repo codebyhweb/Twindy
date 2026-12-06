@@ -6,7 +6,7 @@
 class DuoAudio {
     constructor() {
         this.ctx = null;
-        this.enabled = localStorage.getItem('duoplay_sound') !== 'disabled';
+        this.enabled = localStorage.getItem('twindy_sound') !== 'disabled';
     }
 
     init() {
@@ -21,7 +21,7 @@ class DuoAudio {
 
     toggle() {
         this.enabled = !this.enabled;
-        localStorage.setItem('duoplay_sound', this.enabled ? 'enabled' : 'disabled');
+        localStorage.setItem('twindy_sound', this.enabled ? 'enabled' : 'disabled');
         return this.enabled;
     }
 

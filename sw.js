@@ -2,7 +2,7 @@
  * DUO PLAY - Progressive Web App Service Worker
  */
 
-const CACHE_NAME = 'duoplay-cache-v1';
+const CACHE_NAME = 'twindy-cache-v1';
 const ASSETS_TO_CACHE = [
     '/',
     '/manifest.json',

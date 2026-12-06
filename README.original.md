@@ -41,7 +41,7 @@
 
 - **Frontend:** Mobile-first responsive HTML5, Tailwind CSS, Vanilla JavaScript, Web Audio API procedural sound engine.
 - **Backend:** PHP 8+ (Zero external framework dependencies, clean modular structure).
-- **Database:** SQLite (default zero-config out of the box in `database/duoplay.sqlite`) or MySQL (switchable in `includes/config.php`).
+- **Database:** SQLite (default zero-config out of the box in `database/twindy.sqlite`) or MySQL (switchable in `includes/config.php`).
 - **Realtime Engine:** High-frequency Server-Sent Events (SSE) stream via `api/realtime/stream.php` with automatic polling fallback. Also supports Pusher/Ably optionally.
 - **Audio & Voice:** WebRTC peer-to-peer audio with Google STUN servers and audio analyser level indicator.
 - **PWA:** Service worker (`sw.js`), `manifest.json`, high-DPI vector icons, and offline fallback mode.
