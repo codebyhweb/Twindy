@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="192" height="192">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#0B0E17" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <path d="M256,380 C256,380 130,290 130,195 C130,140 170,105 220,105 C242,105 256,120 256,120 C256,120 270,105 292,105 C342,105 382,140 382,195 C382,290 256,380 256,380 Z" fill="url(#glowGrad)" />
+  <rect x="190" y="225" width="132" height="70" rx="35" fill="#0B0E17" opacity="0.9" />
+  <path d="M225,245 L235,245 L235,255 L245,255 L245,265 L235,265 L235,275 L225,275 L225,265 L215,265 L215,255 L225,255 Z" fill="#F8FAFC" />
+  <circle cx="280" cy="255" r="5" fill="#EC4899" />
+  <circle cx="295" cy="265" r="5" fill="#8B5CF6" />
+</svg>
+

@@ -1,0 +1,50 @@
+{
+  "name": "DUO PLAY - Two Players. One World.",
+  "short_name": "DUO PLAY",
+  "id": "com.duoplay.app",
+  "description": "Private multiplayer web gaming platform designed exclusively for two players.",
+  "start_url": "/dashboard.php",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0E17",
+  "theme_color": "#0B0E17",
+  "categories": ["games", "entertainment", "social"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "All Games",
+      "short_name": "Games",
+      "description": "Browse and launch mini-games",
+      "url": "/games.php",
+      "icons": [{ "src": "/assets/icons/icon-192.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Private Chat",
+      "short_name": "Chat",
+      "description": "Open private message thread",
+      "url": "/chat.php",
+      "icons": [{ "src": "/assets/icons/icon-192.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Scores",
+      "short_name": "Leaderboard",
+      "description": "Head-to-head records and points",
+      "url": "/scores.php",
+      "icons": [{ "src": "/assets/icons/icon-192.svg", "sizes": "192x192" }]
+    }
+  ]
+}
